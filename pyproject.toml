@@ -2,7 +2,7 @@
 # generated project: cookiecutter only renders {{cookiecutter.project_slug}}/.
 [project]
 name = "ai-circus-template-site"
-version = "1.0.0"
+version = "1.0.1"
 description = "Documentation website of AI Open Starter (ai-circus-template)."
 requires-python = ">=3.14"
 dependencies = []
