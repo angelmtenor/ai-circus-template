@@ -1,5 +1,5 @@
 # Pre-commit settings / QA
-# Author: {{cookiecutter.author_name}}. Scaffolded from ai-circus-template.
+# Author: {{cookiecutter.author_name}}. Scaffolded from AI Open Starter (ai-circus-template).
 # Update hooks: `uv run pre-commit autoupdate`
 
 repos:
