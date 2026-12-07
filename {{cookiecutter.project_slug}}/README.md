@@ -4,15 +4,17 @@
 
 ---
 
+![Python](https://img.shields.io/badge/python-{{cookiecutter.python_version}}%2B-3776AB?logo=python&logoColor=white)
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
-![Package Version](https://img.shields.io/badge/Package%20Version-{{cookiecutter.version}}-green?style=for-the-badge)
-![Supported Python Versions](https://img.shields.io/badge/Supported%20Python%20Versions-{{cookiecutter.python_version}}%2B-blue?style=for-the-badge)
+
+Releases and their notes: [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
 ## 🖥️ Prerequisites: Development Environment
 
-This project targets Linux (native, WSL, remote VM, or a VS Code Dev Container):
+This project targets Linux, **Ubuntu 24.04 LTS or newer (26.04 LTS recommended)**: native, WSL,
+a remote VM, or a VS Code Dev Container. macOS works too.
 
 - If you don't already have it, install [VS Code](https://code.visualstudio.com/download) on your
   **host machine** first. For **WSL**, add the
@@ -22,7 +24,7 @@ This project targets Linux (native, WSL, remote VM, or a VS Code Dev Container):
   ("Remote-SSH: Connect to Host...").
 - **macOS / native Linux:** already Unix-based — skip ahead to Quick Start.
 - **Windows:** use **WSL** ([install guide](https://learn.microsoft.com/en-us/windows/wsl/install)).
-- **Remote VM** (AWS/Azure/GCP/on-prem): provision a Linux base and connect over SSH.
+- **Remote VM** (AWS/Azure/GCP/on-prem): provision an Ubuntu base and connect over SSH.
 - **VS Code Dev Container:** open this folder in VS Code and let it build `.devcontainer/Dockerfile`.
 
 You'll need [uv](https://docs.astral.sh/uv/getting-started/installation/) installed to manage the virtual
@@ -135,3 +137,7 @@ files:
 
 `.copilotignore` and `.geminiignore` additionally instruct those tools to never read `.env`,
 `*.pem`, `*.key`, or `**/secrets*`/`**/credentials*` files.
+
+---
+
+<sub>Scaffolded from [ai-circus-template](https://github.com/angelmtenor/ai-circus-template).</sub>

@@ -1,0 +1,19 @@
+# Tooling for the template repository itself (the documentation website). Not a package, and not part of a
+# generated project: cookiecutter only renders {{cookiecutter.project_slug}}/.
+[project]
+name = "ai-circus-template-site"
+version = "1.0.0"
+description = "Documentation website of ai-circus-template."
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+docs = [
+    # MkDocs 2.x drops the plugin/theme API Material relies on: stay on 1.x.
+    "mkdocs>=1.6.1,<2",
+    "mkdocs-material>=9.6,<10",
+]
+
+[tool.uv]
+package = false
+default-groups = ["docs"]

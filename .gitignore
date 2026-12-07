@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .ruff_cache/
 .pytest_cache/
+.venv/
+
+# MkDocs build output (make docs-build)
+site/
