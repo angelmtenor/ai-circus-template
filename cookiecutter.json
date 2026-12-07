@@ -2,7 +2,7 @@
   "project_name": "My Python Project",
   "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '-').replace('_', '-') }}",
   "package_name": "{{ cookiecutter.project_slug.replace('-', '_') }}",
-  "project_description": "A Python application scaffolded from ai-circus-template.",
+  "project_description": "A Python application scaffolded from AI Open Starter.",
   "author_name": "Your Name",
   "author_email": "you@example.com",
   "github_username_or_org": "your-org",

@@ -1,8 +1,14 @@
-# ai-circus-template
+# AI Open Starter
+
+> **About the name.** Part of the AI Open family: Platform, Training, Toolkit and Starter.
+> The family was first called AI Circus, a nod to Monty Python's Flying Circus, so the
+> repository paths and the `ai-circus` package keep that name.
+
+**Part of AI Open: open, governed AI, written for humans and agents.**
 
 **A [cookiecutter](https://cookiecutter.readthedocs.io/) scaffold for Python projects that pass
 `make check` from their first minute:** packaging, backend services, CLIs, libraries. It carries
-the conventions of AI Open Framework v1.0.0, whose services are generated from it.
+the conventions of AI Open Platform v1.0, whose services are generated from it.
 
 ---
 
@@ -20,19 +26,19 @@ cd <your-project-slug> && make setup && make check
 
 ---
 
-## Part of a suite
+## Part of the AI Open family
 
 Four open-source repositories, each with one job:
 
 | Repository | Its job | Start here when… |
 |---|---|---|
-| 🎓 [AI Open Training](https://github.com/angelmtenor/ai-open-training) ([website](https://angelmtenor.github.io/ai-open-training/)) | The course: 18 modules in four levels, from your development environment to a capstone on Kubernetes | you want to **learn** AI engineering step by step (module 01 generates a project from this template) |
-| 🧩 **ai-circus-template** (this repo) | The scaffold: a new Python project with the quality bar built in | you want to **start** a project |
-| 🎪 [ai-circus](https://github.com/angelmtenor/ai-circus) ([website](https://angelmtenor.github.io/ai-circus/)) | A small reference backend (RAG retriever, two agent demos) and a curated tool landscape | you want a **compact example** of these conventions on GenAI code |
-| 🚀 [AI Open Framework](https://github.com/angelmtenor/ai-circus-framework) ([website](https://angelmtenor.github.io/ai-circus-framework/)) | The full platform: multi-tenant ML, RAG and agents with governance, on Kubernetes; every backend service is a project generated from this template | you want the **same ideas at full scale** |
+| 🎪 [AI Open Platform](https://github.com/angelmtenor/ai-circus-framework) ([website](https://angelmtenor.github.io/ai-circus-framework/)) | The running platform: multi-tenant ML, RAG and agents with governance, on Kubernetes; every backend service is a project generated from this template | you want the **same ideas at full scale** |
+| 🎓 [AI Open Training](https://github.com/angelmtenor/ai-open-training) ([website](https://angelmtenor.github.io/ai-open-training/)) | The course: 18 modules in four levels, from your development environment to a capstone on Kubernetes (module 01 generates a project from this template) | you want to **learn** AI engineering step by step |
+| 🧰 [AI Open Toolkit](https://github.com/angelmtenor/ai-circus) ([website](https://angelmtenor.github.io/ai-circus/)) | A small reference backend you can read in an afternoon (RAG retriever, two agent demos), and the tool landscape | you want a **compact example** of the conventions on GenAI code |
+| 🧩 **AI Open Starter** (this repo) | The cookiecutter template: a new Python project that passes `make check` from its first minute | you want to **start** a project |
 
 The generated project is general-purpose: no GenAI or LLM packages. Add them when your project
-needs them; ai-circus and the framework show how.
+needs them; AI Open Toolkit and AI Open Platform show how.
 
 ---
 
@@ -63,7 +69,7 @@ needs them; ai-circus and the framework show how.
   truth; `CLAUDE.md`, `GEMINI.md` and `.github/copilot-instructions.md` point back to them, and
   `.copilotignore`/`.geminiignore` keep secrets out of agent context.
 
-### In line with AI Open Framework v1.0.0
+### In line with AI Open Platform v1.0
 
 | Convention | In a generated project |
 |---|---|
@@ -73,8 +79,8 @@ needs them; ai-circus and the framework show how.
 | CI | `check`, full-history `gitleaks`, `container-scan` (Trivy HIGH/CRITICAL + SPDX SBOM), `commitlint`; `contents: read` by default; every action pinned by commit SHA |
 | Dependabot | Weekly, grouped minor/patch, `setup(deps)` commits: `uv`, GitHub Actions, Docker |
 | Dockerfile | Multi-stage, `uv` pinned by version, uv cache mount, non-root `app` user |
-| Dependency floors | `filelock>=4.3.3` (`uv audit` fails below it; it broke the framework's CI). `oauthlib` is not in a generated project; if you add it, take 4.0.1 or newer |
-| Agent rules | `AGENTS.md`, `SKILLS.md` and `CLAUDE.md` are the framework services' own files |
+| Dependency floors | `filelock>=4.3.3` (`uv audit` fails below it; it broke the Platform's CI). `oauthlib` is not in a generated project; if you add it, take 4.0.1 or newer |
+| Agent rules | `AGENTS.md`, `SKILLS.md` and `CLAUDE.md` are the Platform services' own files |
 
 ---
 
