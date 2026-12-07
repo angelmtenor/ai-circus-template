@@ -3,6 +3,19 @@
 Notable changes per release, newest first. Versions follow [Semantic Versioning](https://semver.org/) and every
 release is a git-flow tag (`git tag`). Releases before v1.0.0 are only recorded as tags and in `git log`.
 
+## v1.0.1 — 2026-12-07
+
+**AI Open Starter, part of the AI Open family.** The display name is now AI Open Starter, next to
+[AI Open Platform](https://github.com/angelmtenor/ai-circus-framework), [AI Open Training](https://github.com/angelmtenor/ai-open-training)
+and [AI Open Toolkit](https://github.com/angelmtenor/ai-circus). The repository and the `uvx cookiecutter` URL keep
+their names, and a generated project is unchanged apart from two comments.
+
+### Changed
+- README: the family's tagline and a note on the name under the title; the suite table becomes the AI Open family,
+  and the conventions section points at AI Open Platform v1.0.
+- Documentation site, cookiecutter's default `project_description` and the generated `.pre-commit-config.yaml`
+  header name AI Open Starter.
+
 ## v1.0.0 — 2026-12-07
 
 **The first stable release.** The template carries AI Open Framework v1.0.0's conventions (the framework's services
