@@ -3,7 +3,14 @@
 Notable changes per release, newest first. Versions follow [Semantic Versioning](https://semver.org/) and every
 release is a git-flow tag (`git tag`). Releases before v1.0.0 are only recorded as tags and in `git log`.
 
-## Unreleased
+## v1.0.0 — 2026-12-07
+
+**The first stable release.** The template carries AI Open Framework v1.0.0's conventions (the framework's services
+are generated from it) and is now documented as part of a four-repo suite with
+[AI Open Training](https://github.com/angelmtenor/ai-open-training), [ai-circus](https://github.com/angelmtenor/ai-circus)
+and [AI Open Framework](https://github.com/angelmtenor/ai-circus-framework). From here on,
+[Semantic Versioning](https://semver.org/) covers the `cookiecutter.json` prompts and the generated project's `make`
+targets: a breaking change to either means a new major version.
 
 ### Changed
 - **The suite:** the README presents the template next to
