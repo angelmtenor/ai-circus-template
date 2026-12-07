@@ -2,16 +2,16 @@
 # The pages are the repository's own Markdown files (README.md, CHANGELOG.md): scripts/docs_site_hooks.py adds every
 # page listed in `nav` from the repository root, so nothing is copied into docs/.
 # Local: `make docs` (serve with live reload) and `make docs-build` (strict build into site/, as CI does).
-site_name: ai-circus-template
+site_name: AI Open Starter
 site_description: >-
-  A cookiecutter scaffold for Python projects that pass `make check` from their first minute: uv, ruff, pyrefly,
+  Part of AI Open: open, governed AI, written for humans and agents. A cookiecutter scaffold for Python projects that pass `make check` from their first minute: uv, ruff, pyrefly,
   pytest, pre-commit with gitleaks, a CVE audit, a hardened Dockerfile, CI and AGENTS.md for coding agents.
 site_author: Angel Martinez-Tenor
 site_url: https://angelmtenor.github.io/ai-circus-template/
 repo_url: https://github.com/angelmtenor/ai-circus-template
 repo_name: angelmtenor/ai-circus-template
 edit_uri: edit/main/
-copyright: ai-circus-template · MIT License
+copyright: AI Open Starter · MIT License
 
 docs_dir: docs
 site_dir: site
@@ -75,7 +75,10 @@ extra:
       name: AI Open Training, the course
     - icon: material/rocket-launch
       link: https://angelmtenor.github.io/ai-circus-framework/
-      name: AI Open Framework
+      name: AI Open Platform
+    - icon: material/toolbox
+      link: https://angelmtenor.github.io/ai-circus/
+      name: AI Open Toolkit, a compact reference backend and the tool landscape
 
 plugins:
   - search
