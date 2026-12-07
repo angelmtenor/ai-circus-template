@@ -1,5 +1,6 @@
-# Keeps this repo's own workflow action pins current (the template has no lockfile of
-# its own — generated projects get their own .github/dependabot.yml).
+# Keeps this repo's own workflow action pins and docs tooling current (generated projects get their own
+# {{cookiecutter.project_slug}}/.github/dependabot.yml). Commit prefix `setup` (scope `deps`) keeps these PRs
+# valid under the generated projects' commitlint conventions.
 version: 2
 updates:
   - package-ecosystem: "github-actions"
@@ -12,3 +13,15 @@ updates:
     groups:
       actions:
         patterns: ["*"]
+
+  # The documentation website's tooling (pyproject.toml / uv.lock at the repository root).
+  - package-ecosystem: "uv"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "setup"
+      include: "scope"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]

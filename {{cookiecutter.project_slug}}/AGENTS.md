@@ -36,7 +36,8 @@ is STRICTLY MANDATORY to ensure repository integrity, security, and quality.
   `git flow feature finish <name>` (merges into `develop`). Never merge a feature branch straight
   into `main`.
 - **Releases:** `git flow release start vX.Y.Z` from `develop`; `git flow release finish vX.Y.Z`
-  merges into both `main` and `develop` and tags it. Versioning follows SemVer.
+  merges into both `main` and `develop` and tags it. Versioning follows SemVer. On the release
+  branch, bump `version` in `pyproject.toml` and add the release notes to `CHANGELOG.md`.
 - **Hotfixes:** branch `hotfix/<name>` from `main`; `git flow hotfix finish <name>` merges into
   both `main` and `develop` and tags it.
 - **Agents:** the "No Pushing" rule in section 3 applies here too — prepare the exact
